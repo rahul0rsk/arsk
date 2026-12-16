@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Happy Birthday Naa Ammadhi! 🎂💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :root {
+      --pink-1: #ff2a7a;
+      --pink-2: #ff6b9d;
+      --pink-soft: #ffe4ef;
+      --ink: #3b1936;
+      --muted: #6c3b64;
+      --card-bg: rgba(255, 255, 255, 0.95);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Quicksand', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+      background:
+        radial-gradient(circle at 12% 15%, rgba(255, 133, 179, 0.35), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(125, 211, 252, 0.38), transparent 38%),
+        radial-gradient(circle at 50% 88%, rgba(251, 191, 36, 0.22), transparent 42%),
+        linear-gradient(135deg, #ffe3ec 0%, #f3e8ff 48%, #dff6ff 100%);
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: clip;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: max(16px, env(safe-area-inset-top)) clamp(12px, 3.5vw, 28px) max(56px, env(safe-area-inset-bottom));
+      position: relative;
+    }
+
+    .yt-audio-host {
+      position: fixed;
+      bottom: 2px;
+      right: 2px;
+      width: 120px;
+      height: 120px;
+      opacity: 0.01;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .bg-hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .floating-svg {
+      position: fixed;
+      bottom: -50px;
+      width: 26px;
+      height: 26px;
+      animation: floatUp linear forwards;
+      opacity: 0.9;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(0deg) scale(0.9); opacity: 0.95; }
+      50% { transform: translateY(-55vh) rotate(180deg) scale(1.06); opacity: 0.85; }
+      100% { transform: translateY(-112vh) rotate(360deg) scale(0.85); opacity: 0; }
+    }
+
+    .confetti-piece {
+      position: fixed;
+      width: 9px;
+      height: 13px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 45;
+      animation: confettiFall 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      will-change: transform, opacity;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translate(0, 0) rotate(0deg) scale(0.6); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) rotate(720deg) scale(1); opacity: 0; }
+    }
+
+    .nickname-pop {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.98);
+      color: var(--pink-1);
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(0.88rem, 2.5vw, 1rem);
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 2px solid #ff9ec4;
+      box-shadow: 0 10px 24px rgba(255, 42, 122, 0.24);
+      pointer-events: none;
+      z-index: 40;
+      max-width: 85vw;
+      text-align: center;
+      animation: popFade 2s ease forwards;
+    }
+
+    @keyframes popFade {
+      0% { transform: translateY(12px) scale(0.75); opacity: 0; }
+      20% { transform: translateY(0) scale(1.05); opacity: 1; }
+      100% { transform: translateY(-42px) scale(0.95); opacity: 0; }
+    }
+
+    .top-bar {
+      width: 100%;
+      max-width: 1020px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      z-index: 10;
+      margin-bottom: 16px;
+    }
+
+    .brand-pill {
+      background: rgba(255, 255, 255, 0.88);
+      border: 2px solid #ffc2d9;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: clamp(0.8rem, 2.2vw, 0.9rem);
+      padding: 7px 14px;
+      border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(255, 42, 122, 0.1);
+    }
+
+    .music-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .music-btn {
+      background: linear-gradient(135deg, #ffffff, #fff0f6);
+      border: 2px solid #ff75a8;
+      color: var(--pink-1);
+      font-family: 'Quicksand', 'Segoe UI Emoji', sans-serif;
+      font-weight: 700;
+      font-size: clamp(0.8rem, 2.2vw, 0.92rem);
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(255, 42, 122, 0.18);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+    }
+
+    .music-btn:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 10px 24px rgba(255, 42, 122, 0.26);
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    .celebration-scene-svg:focus-visible {
+      outline: 3px solid #7c3aed;
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    .music-btn.playing {
+      background: linear-gradient(135deg, #ff2a7a, #ff758c);
+      color: #fff;
+      border-color: #ff2a7a;
+    }
+
+    .pick-mp3-btn {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.8px dashed #ff75a8;
+      color: var(--muted);
+      font-family: 'Quicksand', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 8px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-height: 40px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .pick-mp3-btn:hover {
+      background: #fff0f6;
+      color: var(--pink-1);
+    }
+
+    .eq-bars {
+      display: none;
+      align-items: flex-end;
+      gap: 2px;
+      height: 13px;
+    }
+
+    .music-btn.playing .eq-bars {
+      display: inline-flex;
+    }
+
+    .eq-bars span {
+      width: 3px;
+      background: #fff;
+      border-radius: 2px;
+      animation: eqBounce 0.6s infinite alternate ease-in-out;
+    }
+
+    .eq-bars span:nth-child(2) { animation-delay: 0.18s; }
+    .eq-bars span:nth-child(3) { animation-delay: 0.34s; }
+
+    @keyframes eqBounce {
+      0% { height: 4px; }
+      100% { height: 13px; }
+    }
+
+    .song-hint-banner {
+      display: none;
+      width: 100%;
+      max-width: 640px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 2px solid #ffb3d1;
+      color: var(--ink);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      text-align: center;
+      line-height: 1.45;
+      z-index: 10;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: clamp(16px, 3vw, 24px);
+      max-width: 740px;
+      width: 100%;
+      z-index: 2;
+      padding: 0 4px;
+    }
+
+    header h1 {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(1.6rem, 4.8vw, 2.6rem);
+      color: var(--pink-1);
+      text-shadow: 0 3px 0 #ffffff, 0 8px 20px rgba(255, 42, 122, 0.18);
+      line-height: 1.22;
+    }
+
+    header p {
+      font-size: clamp(0.9rem, 2.5vw, 1.02rem);
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .card {
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: clamp(22px, 4vw, 30px);
+      padding: clamp(20px, 4vw, 32px) clamp(16px, 3.8vw, 28px);
+      max-width: 640px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(255, 42, 122, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+      border: 3px solid #ffb3d1;
+      z-index: 2;
+      position: relative;
+    }
+
+    .cute-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(10px, 3vw, 16px);
+      margin-bottom: 14px;
+      animation: bounceCute 1.8s infinite ease-in-out;
+    }
+
+    .char-svg {
+      width: clamp(66px, 16vw, 84px);
+      height: clamp(66px, 16vw, 84px);
+      filter: drop-shadow(0 6px 10px rgba(255, 42, 122, 0.22));
+    }
+
+    @keyframes bounceCute {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-8px) scale(1.04); }
+    }
+
+    .start-stage {
+      display: block;
+      animation: fadeSlideIn 0.45s ease;
+    }
+
+    .start-stage h2 {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      color: var(--pink-1);
+      font-size: clamp(1.3rem, 3.8vw, 1.6rem);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .start-stage p {
+      font-size: clamp(0.92rem, 2.5vw, 1rem);
+      font-weight: 700;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .progress-pill {
+      display: inline-block;
+      background: #ffe4ef;
+      color: var(--pink-1);
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: 0.85rem;
+      padding: 5px 15px;
+      border-radius: 999px;
+      border: 1.5px solid #ffb3d1;
+      margin-bottom: 12px;
+    }
+
+    .question-box {
+      background: linear-gradient(180deg, #fff8fb 0%, #fff0f6 100%);
+      border: 2px solid #ffd1e3;
+      border-radius: 22px;
+      padding: clamp(14px, 3.2vw, 20px) clamp(12px, 3vw, 18px);
+      margin-bottom: 12px;
+      transition: opacity 0.28s ease, transform 0.28s ease;
+    }
+
+    .question-box.entering {
+      animation: fadeSlideIn 0.35s ease forwards;
+    }
+
+    .question-box.hiding {
+      opacity: 0;
+      transform: translateY(-14px) scale(0.96);
+      pointer-events: none;
+    }
+
+    .question-text {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(1.1rem, 3.3vw, 1.32rem);
+      color: var(--ink);
+      line-height: 1.48;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .sub-tease {
+      font-size: clamp(0.88rem, 2.4vw, 0.96rem);
+      color: #d91463;
+      font-weight: 700;
+      min-height: 36px;
+      margin: 10px 0 18px;
+      line-height: 1.45;
+    }
+
+    .btn-area {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      min-height: 54px;
+      flex-wrap: wrap;
+    }
+
+    .btn-yes {
+      background: linear-gradient(135deg, #ff2a7a, #ff758c);
+      color: #ffffff;
+      border: none;
+      padding: 12px 22px;
+      font-size: clamp(0.92rem, 2.5vw, 1.02rem);
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(255, 42, 122, 0.34);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
+      z-index: 5;
+      min-height: 46px;
+    }
+
+    .btn-yes:hover:not(:disabled) {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 12px 26px rgba(255, 42, 122, 0.42);
+    }
+
+    .btn-yes:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .btn-no {
+      background: #f6f3f7;
+      color: #6f5a6d;
+      border: 2px dashed #d4b8cf;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-family: 'Quicksand', 'Segoe UI Emoji', sans-serif;
+      font-weight: 700;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: left 0.14s ease-out, top 0.14s ease-out, transform 0.14s ease-out;
+      z-index: 999;
+      user-select: none;
+      white-space: nowrap;
+      min-height: 44px;
+      box-shadow: 0 8px 18px rgba(59, 25, 54, 0.12);
+    }
+
+    .question-stage,
+    .letter-stage,
+    .cake-stage,
+    .gate-stage,
+    .grand-reveal {
+      display: none;
+      animation: fadeSlideIn 0.45s ease;
+    }
+
+    .letter-stage h2,
+    .cake-stage h2,
+    .gate-stage h2 {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      color: var(--pink-1);
+      font-size: clamp(1.32rem, 3.8vw, 1.65rem);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .secret-letter {
+      text-align: left;
+      background: #fff8fb;
+      border: 2px dashed #ff9ec4;
+      border-radius: 22px;
+      padding: clamp(14px, 3.2vw, 20px);
+      line-height: 1.72;
+      font-size: clamp(0.92rem, 2.4vw, 0.98rem);
+      color: var(--ink);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .secret-letter p + p {
+      margin-top: 10px;
+    }
+
+    .letter-sign {
+      margin-top: 14px;
+      text-align: right;
+      color: var(--pink-1);
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+    }
+
+    /* Choreographed Cartoon + Candle Blow + Cake Cutting Arena */
+    .cartoon-arena {
+      background: linear-gradient(180deg, #fff5fa 0%, #f3e8ff 52%, #e8f8ff 100%);
+      border: 2px solid #ffb3d1;
+      border-radius: 24px;
+      padding: 14px 10px 18px;
+      margin: 14px 0 18px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: inset 0 2px 12px rgba(255, 255, 255, 0.9);
+    }
+
+    .celebration-scene-svg {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      cursor: pointer;
+      user-select: none;
+      overflow: visible;
+    }
+
+    #bunnyCharacter {
+      transform-origin: 105px 150px;
+      animation: buddyIdleBob 2.2s infinite ease-in-out;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes buddyIdleBob {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      50% { transform: translate(0px, -5px) rotate(1.5deg); }
+    }
+
+    #earLeft {
+      transform-origin: 86px 76px;
+      animation: earWiggleL 2.6s infinite ease-in-out;
+    }
+
+    #earRight {
+      transform-origin: 124px 76px;
+      animation: earWiggleR 2.6s infinite ease-in-out;
+    }
+
+    @keyframes earWiggleL {
+      0%, 100% { transform: rotate(-10deg); }
+      50% { transform: rotate(-17deg); }
+    }
+
+    @keyframes earWiggleR {
+      0%, 100% { transform: rotate(10deg); }
+      50% { transform: rotate(17deg); }
+    }
+
+    .scene-blowing #bunnyCharacter {
+      animation: buddyBlowLean 1.1s ease-in-out forwards;
+    }
+
+    @keyframes buddyBlowLean {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      35% { transform: translate(12px, -6px) rotate(-6deg) scale(1.03); }
+      65% { transform: translate(34px, 4px) rotate(13deg) scale(1.05); }
+      100% { transform: translate(18px, 0px) rotate(4deg) scale(1.02); }
+    }
+
+    #blowCheeks,
+    #blowMouthO {
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .scene-blowing #blowCheeks,
+    .scene-blowing #blowMouthO {
+      opacity: 1;
+    }
+
+    .scene-blowing #happySmile {
+      opacity: 0;
+    }
+
+    #windGustGroup {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .scene-blowing #windGustGroup {
+      animation: windBlast 1.05s ease-out forwards;
+    }
+
+    @keyframes windBlast {
+      0% { opacity: 0; transform: translateX(-25px) scaleX(0.4); }
+      25% { opacity: 1; transform: translateX(0px) scaleX(1); }
+      85% { opacity: 0.9; transform: translateX(48px) scaleX(1.15); }
+      100% { opacity: 0; transform: translateX(70px) scaleX(1.2); }
+    }
+
+    .flame-item {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: flameDance 0.28s infinite alternate ease-in-out;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .flame-item:nth-of-type(2) { animation-delay: 0.1s; }
+    .flame-item:nth-of-type(3) { animation-delay: 0.2s; }
+
+    @keyframes flameDance {
+      0% { transform: scale(0.94) rotate(-4deg); }
+      100% { transform: scale(1.08) rotate(4deg); }
+    }
+
+    .scene-blown .flame-item {
+      animation: flameExtinguish 0.55s ease-out forwards;
+    }
+
+    @keyframes flameExtinguish {
+      0% { transform: skewX(0deg) scale(1); opacity: 1; }
+      40% { transform: skewX(38deg) scaleX(1.35) scaleY(0.6); opacity: 0.9; }
+      100% { transform: skewX(52deg) scale(0.05) translate(16px, -12px); opacity: 0; }
+    }
+
+    #smokeWisps {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .scene-blown #smokeWisps {
+      animation: smokeFloatUp 1.5s ease-out 0.25s forwards;
+    }
+
+    @keyframes smokeFloatUp {
+      0% { opacity: 0; transform: translateY(4px) scale(0.7); }
+      30% { opacity: 0.9; }
+      100% { opacity: 0; transform: translateY(-28px) scale(1.35); }
+    }
+
+    #buddyKnifeGroup {
+      opacity: 0;
+      transform-origin: 146px 134px;
+      transition: opacity 0.25s ease;
+    }
+
+    .scene-cutting #buddyKnifeGroup {
+      opacity: 1;
+      animation: knifeSliceMotion 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes knifeSliceMotion {
+      0% { transform: translate(0, 0) rotate(-35deg); }
+      30% { transform: translate(8px, -26px) rotate(-48deg); }
+      62% { transform: translate(18px, 24px) rotate(14deg); }
+      82% { transform: translate(16px, 18px) rotate(8deg); }
+      100% { transform: translate(6px, -18px) rotate(-25deg); }
+    }
+
+    .scene-cutting #bunnyCharacter {
+      animation: buddyCutAndCheer 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes buddyCutAndCheer {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      28% { transform: translate(78px, -14px) rotate(6deg); }
+      58% { transform: translate(86px, 4px) rotate(10deg); }
+      78% { transform: translate(54px, -22px) rotate(-6deg) scale(1.07); }
+      100% { transform: translate(44px, 0px) rotate(0deg) scale(1.03); }
+    }
+
+    #cutSeamLine {
+      opacity: 0;
+      transition: opacity 0.3s ease 0.55s;
+    }
+
+    .scene-cutting #cutSeamLine {
+      opacity: 1;
+    }
+
+    #sliceSparkles {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .scene-cutting #sliceSparkles {
+      animation: sparkleBurst 0.9s ease-out 0.52s forwards;
+    }
+
+    @keyframes sparkleBurst {
+      0% { opacity: 0; transform: scale(0.3); }
+      40% { opacity: 1; transform: scale(1.15); }
+      100% { opacity: 0; transform: scale(1.5) translateY(-10px); }
+    }
+
+    #miniServingPlate {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.45s ease 0.6s, transform 0.45s ease 0.6s;
+    }
+
+    .scene-cutting #miniServingPlate {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    #cutCakeSlice {
+      opacity: 0;
+      transform: translate(0px, 0px) rotate(0deg);
+      transform-origin: 343px 170px;
+      transition: opacity 0.25s ease 0.58s, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.62s;
+    }
+
+    .scene-cutting #cutCakeSlice {
+      opacity: 1;
+      transform: translate(82px, 12px) rotate(3deg);
+    }
+
+    .cake-status-msg {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(0.94rem, 2.5vw, 1.04rem);
+      color: var(--pink-1);
+      margin-top: 8px;
+      min-height: 26px;
+    }
+
+    .cartoon-speech {
+      background: rgba(255, 255, 255, 0.95);
+      border: 2px solid #ff9ec4;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: clamp(0.84rem, 2.3vw, 0.92rem);
+      padding: 8px 14px;
+      border-radius: 18px;
+      margin-top: 10px;
+      display: inline-block;
+      box-shadow: 0 4px 12px rgba(255, 42, 122, 0.08);
+    }
+
+    /* Final Memory Answer Gate */
+    .gate-box {
+      background: #fff8fb;
+      border: 2px solid #ffc2d9;
+      border-radius: 22px;
+      padding: 18px 14px;
+      margin: 14px 0 18px;
+    }
+
+    .gate-prompt {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(1.02rem, 3vw, 1.18rem);
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.45;
+    }
+
+    .gate-input {
+      width: 100%;
+      max-width: 360px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 2px solid #ff85b3;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 16px; /* Prevents iOS Safari auto-zoom on focus */
+      font-weight: 700;
+      color: var(--ink);
+      background: #ffffff;
+      text-align: center;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gate-input:focus {
+      border-color: var(--pink-1);
+      box-shadow: 0 0 0 4px rgba(255, 42, 122, 0.14);
+    }
+
+    .gate-feedback {
+      margin-top: 10px;
+      min-height: 24px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #d91463;
+    }
+
+    /* Final Birthday Wish Reveal */
+    .grand-banner {
+      background: linear-gradient(135deg, #ff2a7a, #ff758c);
+      color: #fff;
+      border-radius: 22px;
+      padding: 20px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 28px rgba(255, 42, 122, 0.3);
+    }
+
+    .grand-banner h2 {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: clamp(1.45rem, 4.4vw, 1.98rem);
+      line-height: 1.25;
+      text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    .last-meet-badge {
+      display: inline-block;
+      background: #fff0f6;
+      color: var(--pink-1);
+      border: 2px solid #ffb3d1;
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: 0.94rem;
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .grand-reveal p {
+      font-size: clamp(0.94rem, 2.5vw, 1.02rem);
+      line-height: 1.68;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .grand-reveal p + p {
+      margin-top: 10px;
+    }
+
+    .memories-section {
+      max-width: 1020px;
+      width: 100%;
+      margin-top: clamp(28px, 5vw, 42px);
+      z-index: 2;
+      text-align: center;
+    }
+
+    .memories-section h2 {
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      color: var(--pink-1);
+      font-size: clamp(1.4rem, 3.8vw, 1.75rem);
+      margin-bottom: 6px;
+      text-shadow: 1px 1px 0 #fff;
+    }
+
+    .memories-section p {
+      font-size: clamp(0.9rem, 2.4vw, 0.98rem);
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+      gap: 16px;
+    }
+
+    .memory-card {
+      background: #fff;
+      padding: 12px 14px 18px 14px;
+      border-radius: 20px;
+      box-shadow: 0 12px 26px rgba(74, 37, 69, 0.08);
+      border: 2px solid #ffd1e3;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      animation: fadeSlideIn 0.45s ease;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 32px rgba(255, 42, 122, 0.14);
+    }
+
+    .photo-box {
+      width: 100%;
+      height: 190px;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      background: #ffe6f0;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .memory-caption {
+      margin-top: 11px;
+      font-family: 'Fredoka', 'Segoe UI Emoji', sans-serif;
+      font-size: 1.02rem;
+      color: var(--pink-1);
+    }
+
+    .memory-date {
+      font-size: 0.85rem;
+      color: var(--ink);
+      font-weight: 700;
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+
+    .empty-memories-note {
+      background: rgba(255, 255, 255, 0.82);
+      border: 2px dashed #ffb3d1;
+      border-radius: 20px;
+      padding: 18px 16px;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.92rem;
+      grid-column: 1 / -1;
+    }
+
+    /* Mobile phones (< 480px) */
+    @media (max-width: 480px) {
+      .top-bar {
+        justify-content: center;
+      }
+
+      .brand-pill {
+        width: 100%;
+        text-align: center;
+      }
+
+      .music-controls {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .btn-area {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .btn-area .btn-yes {
+        width: 100%;
+      }
+
+      .cartoon-arena {
+        padding: 10px 6px 14px;
+      }
+    }
+
+    /* Tablets & Laptops (768px - 1024px) */
+    @media (min-width: 768px) {
+      .card {
+        max-width: 660px;
+      }
+    }
+
+    /* Desktop wide screens (1025px+) */
+    @media (min-width: 1025px) {
+      .card {
+        max-width: 700px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Primary HTML5 Audio Element -->
+  <audio id="songAudio" loop preload="auto">
+    <source src="JVKE - _her_ (feat. ZVC)(MP3_160K).mp3" type="audio/mpeg" />
+    <source src="JVKE%20-%20_her_%20(feat.%20ZVC)(MP3_160K).mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Hidden file picker fallback so user can load local MP3 anytime if needed -->
+  <input type="file" id="mp3FileInput" accept="audio/*" style="display:none" />
+
+  <!-- Secondary Audio-Only YouTube Fallback Container -->
+  <div class="yt-audio-host" aria-hidden="true">
+    <div id="ytAudioMount"></div>
+  </div>
+
+  <div class="bg-hearts" id="bgHearts"></div>
+
+  <div class="top-bar">
+    <div class="brand-pill">💖 Naa Bangaram Ammadhi Special</div>
+    <div class="music-controls">
+      <button class="music-btn" id="musicBtn" type="button" onclick="toggleMusic()">
+        <span id="musicBtnLabel">🎵 Play "her" — JVKE</span>
+        <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <button class="pick-mp3-btn" type="button" onclick="document.getElementById('mp3FileInput').click()" title="Select local MP3 song file">
+        📂 Load MP3
+      </button>
+    </div>
+  </div>
+
+  <div class="song-hint-banner" id="songHintBanner">
+    🎶 Playing sweet birthday melody! Tip: Keep <strong>JVKE - _her_ (feat. ZVC)(MP3_160K).mp3</strong> in the same folder or tap <strong>📂 Load MP3</strong> to play your exact track.
+  </div>
+
+  <header>
+    <h1>Happy Birthday Naa Ammadhi! 🎂💖</h1>
+  </header>
+
+  <div class="card" id="mainCard">
+    <!-- Stage 0: Welcome Screen -->
+    <div class="start-stage" id="startStage">
+      <div class="cute-top-row">
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cute Baby">
+          <path d="M45 34 Q60 18 75 34" stroke="#3D1C38" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M60 24 Q65 14 72 20" stroke="#3D1C38" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <circle cx="60" cy="64" r="32" fill="#FFE5D9" stroke="#FF4D8D" stroke-width="3"/>
+          <circle cx="48" cy="60" r="4.2" fill="#3D1C38"/>
+          <circle cx="72" cy="60" r="4.2" fill="#3D1C38"/>
+          <circle cx="46.8" cy="58.6" r="1.4" fill="#FFFFFF"/>
+          <circle cx="70.8" cy="58.6" r="1.4" fill="#FFFFFF"/>
+          <ellipse cx="40" cy="68" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+          <ellipse cx="80" cy="68" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+          <path d="M54 73 Q60 79 66 73" stroke="#3D1C38" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M60 88 C51 81, 43 88, 60 101 C77 88, 69 81, 60 88 Z" fill="#FF2A7A"/>
+        </svg>
+
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cute Bunny">
+          <ellipse cx="44" cy="30" rx="10" ry="26" transform="rotate(-10 44 30)" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+          <ellipse cx="44" cy="31" rx="5" ry="18" transform="rotate(-10 44 31)" fill="#FF85B3"/>
+          <ellipse cx="76" cy="30" rx="10" ry="26" transform="rotate(10 76 30)" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+          <ellipse cx="76" cy="31" rx="5" ry="18" transform="rotate(10 76 31)" fill="#FF85B3"/>
+          <circle cx="60" cy="68" r="30" fill="#FFF0F6" stroke="#FF4D8D" stroke-width="3"/>
+          <circle cx="48" cy="65" r="4" fill="#3D1C38"/>
+          <circle cx="72" cy="65" r="4" fill="#3D1C38"/>
+          <circle cx="46.8" cy="63.6" r="1.4" fill="#FFFFFF"/>
+          <circle cx="70.8" cy="63.6" r="1.4" fill="#FFFFFF"/>
+          <ellipse cx="41" cy="72" rx="5" ry="3.2" fill="#FF9EC4"/>
+          <ellipse cx="79" cy="72" rx="5" ry="3.2" fill="#FF9EC4"/>
+          <ellipse cx="60" cy="71" rx="3.5" ry="2.5" fill="#FF2A7A"/>
+          <path d="M55 76 Q60 81 65 76" stroke="#3D1C38" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M60 86 C52 80, 44 86, 60 98 C76 86, 68 80, 60 86 Z" fill="#FF2A7A"/>
+        </svg>
+      </div>
+      <h2>Naa Ammadhi Kosam Chinna Surprise Ready! 🎁✨</h2>
+      <p>
+        Ippudu anni questions hidden lo unnayi ammadhi! Start button nokkagane <strong>JVKE - "her"</strong> song play avuthundi &amp;
+        okkokka question clear chestunte next question display avuthundi 💖
+      </p>
+      <div class="btn-area">
+        <button class="btn-yes" type="button" onclick="startSurprise()">🎶 Start Surprise &amp; Play Song 💖</button>
+      </div>
+    </div>
+
+    <!-- Stage 1: Questions -->
+    <div class="question-stage" id="questionStage">
+      <div class="cute-top-row">
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cute Baby">
+          <path d="M45 34 Q60 18 75 34" stroke="#3D1C38" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M60 24 Q65 14 72 20" stroke="#3D1C38" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <circle cx="60" cy="64" r="32" fill="#FFE5D9" stroke="#FF4D8D" stroke-width="3"/>
+          <circle cx="48" cy="60" r="4.2" fill="#3D1C38"/>
+          <circle cx="72" cy="60" r="4.2" fill="#3D1C38"/>
+          <circle cx="46.8" cy="58.6" r="1.4" fill="#FFFFFF"/>
+          <circle cx="70.8" cy="58.6" r="1.4" fill="#FFFFFF"/>
+          <ellipse cx="40" cy="68" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+          <ellipse cx="80" cy="68" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+          <path d="M54 73 Q60 79 66 73" stroke="#3D1C38" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M60 88 C51 81, 43 88, 60 101 C77 88, 69 81, 60 88 Z" fill="#FF2A7A"/>
+        </svg>
+
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Cute Bunny">
+          <ellipse cx="44" cy="30" rx="10" ry="26" transform="rotate(-10 44 30)" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+          <ellipse cx="44" cy="31" rx="5" ry="18" transform="rotate(-10 44 31)" fill="#FF85B3"/>
+          <ellipse cx="76" cy="30" rx="10" ry="26" transform="rotate(10 76 30)" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+          <ellipse cx="76" cy="31" rx="5" ry="18" transform="rotate(10 76 31)" fill="#FF85B3"/>
+          <circle cx="60" cy="68" r="30" fill="#FFF0F6" stroke="#FF4D8D" stroke-width="3"/>
+          <circle cx="48" cy="65" r="4" fill="#3D1C38"/>
+          <circle cx="72" cy="65" r="4" fill="#3D1C38"/>
+          <circle cx="46.8" cy="63.6" r="1.4" fill="#FFFFFF"/>
+          <circle cx="70.8" cy="63.6" r="1.4" fill="#FFFFFF"/>
+          <ellipse cx="41" cy="72" rx="5" ry="3.2" fill="#FF9EC4"/>
+          <ellipse cx="79" cy="72" rx="5" ry="3.2" fill="#FF9EC4"/>
+          <ellipse cx="60" cy="71" rx="3.5" ry="2.5" fill="#FF2A7A"/>
+          <path d="M55 76 Q60 81 65 76" stroke="#3D1C38" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M60 86 C52 80, 44 86, 60 98 C76 86, 68 80, 60 86 Z" fill="#FF2A7A"/>
+        </svg>
+      </div>
+
+      <div class="progress-pill" id="progressPill">Question 1 / 23 💖</div>
+
+      <div class="question-box" id="questionBox">
+        <div class="question-text" id="questionText"></div>
+      </div>
+
+      <div class="sub-tease" id="teaseText">💡 Chinna hint: "No" button ni touch cheyyalanukunte jagrattha ammadhi! 😄</div>
+
+      <div class="btn-area" id="btnArea">
+        <button class="btn-yes" id="yesBtn" type="button" onclick="handleQuestionYes()">Avunu Naa Ammadhi! 💖</button>
+        <button class="btn-no" id="noBtn" type="button">No 🙈</button>
+      </div>
+    </div>
+
+    <!-- Stage 2: Secret Letter -->
+    <div class="letter-stage" id="letterStage">
+      <div class="cute-top-row">
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Heart Letter">
+          <rect x="22" y="34" width="76" height="54" rx="10" fill="#FFF0F6" stroke="#FF2A7A" stroke-width="3.5"/>
+          <path d="M24 38 L60 66 L96 38" stroke="#FF2A7A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M60 56 C54 51, 48 56, 60 65 C72 56, 66 51, 60 56 Z" fill="#FF2A7A"/>
+        </svg>
+      </div>
+      <h2>Naa Bangaram Ammadhi Kosam Secret Letter 💌</h2>
+
+      <div class="secret-letter">
+        <p>
+          Ammadhi... nuvvu naa life loki vachaka naa gunde lo oka kotta prashanthatha modhalaindi.
+          Nenu enni kastalu chusina, enni tensions unna, nee tho matlade aa koncham sepu naa manasuni
+          chala soft ga, hapi ga marchutundi ra. ✨
+        </p>
+        <p>
+          Nuvvu konchem kopam ga unnapudu, silent ga unnapudu, naa gundelo oka chinna noppi untundi ammadhi.
+          Konni sarlu kopam vachina, ade time lo nee meeda unna prema inka gattiga avuthundi. Nenu eppudu ninnu vadili vellakunda,
+          nee cheyyi pattukuni, nee navvuki kaaranam ga undalani naa manasu korukuntundi. 💕
+        </p>
+        <p>
+          Mana kalisina aa sweet time, mana gunde lo dachukunna enni sweet memories ni create chesindo
+          telusa ammadhi? Aa roju gurtosthene naa manasu hapi avuthundi. 🥰
+        </p>
+        <div class="letter-sign">Eppatiki nee premato,<br />Nee Bujjiodu 💖</div>
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-yes" type="button" onclick="openCakeStage()">🎂 Cake Cutting &amp; Wish Ki Veldham!</button>
+      </div>
+    </div>
+
+    <!-- Stage 3: Choreographed Cartoon Blow Candles & Cut Cake Stage -->
+    <div class="cake-stage" id="cakeStage">
+      <h2>Cartoon Buddy Tho Candles Blow &amp; Cake Cut Cheyi! 🎂🕯️</h2>
+      <p style="font-size:0.94rem; font-weight:700; color:#6d3b66;">
+        Mundhu candles blow cheyinchu, taruvatha cartoon buddy cake cut chesi slice serve chestadu! ✨
+      </p>
+
+      <div class="cartoon-arena" id="cartoonArena">
+        <svg
+          class="celebration-scene-svg"
+          id="celebrationScene"
+          viewBox="0 0 490 235"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          onclick="handleSceneClick()"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();handleSceneClick()}"
+          role="button"
+          tabindex="0"
+          aria-label="Cartoon Buddy Blowing Candles and Cutting Birthday Cake"
+        >
+          <!-- Soft Table Surface -->
+          <ellipse cx="255" cy="212" rx="215" ry="16" fill="#FFD6E8" opacity="0.72"/>
+
+          <!-- Cake Stand & Plate -->
+          <ellipse cx="290" cy="196" rx="96" ry="14" fill="#FFE4F0" stroke="#FF758C" stroke-width="2.5"/>
+          <path d="M266 198 L314 198 L322 211 L258 211 Z" fill="#FF9EC4" stroke="#FF4D8D" stroke-width="2"/>
+
+          <!-- Mini Serving Plate -->
+          <g id="miniServingPlate">
+            <ellipse cx="426" cy="204" rx="44" ry="9" fill="#FFFFFF" stroke="#FF758C" stroke-width="2.2"/>
+            <ellipse cx="426" cy="202" rx="30" ry="5" fill="#FFF0F6"/>
+          </g>
+
+          <!-- Main Birthday Cake Base -->
+          <rect x="218" y="148" width="144" height="46" rx="12" fill="#FFB3D1" stroke="#FF2A7A" stroke-width="2.6"/>
+          <!-- Cake Frosting Top & Drips -->
+          <path d="M218 152 Q232 138 290 138 Q348 138 362 152 L362 160 Q348 168 336 158 Q322 170 308 158 Q290 172 272 158 Q258 170 244 158 Q230 168 218 158 Z" fill="#FFF8FB" stroke="#FF758C" stroke-width="2.2"/>
+          <!-- Decorative Sprinkles -->
+          <circle cx="242" cy="172" r="3" fill="#FF2A7A"/>
+          <circle cx="268" cy="178" r="3" fill="#38BDF8"/>
+          <circle cx="296" cy="171" r="3" fill="#FBBF24"/>
+          <circle cx="322" cy="179" r="3" fill="#A855F7"/>
+          <circle cx="346" cy="172" r="3" fill="#FF2A7A"/>
+
+          <!-- Cut Seam Line -->
+          <path id="cutSeamLine" d="M324 142 L324 194" stroke="#FF2A7A" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+          <!-- Cut Cake Slice Moving onto Serving Plate -->
+          <g id="cutCakeSlice">
+            <path d="M324 144 L362 152 L362 194 L324 194 Z" fill="#FFC2DC" stroke="#FF2A7A" stroke-width="2.2"/>
+            <path d="M324 144 Q344 139 362 152 L362 160 Q344 166 324 157 Z" fill="#FFF8FB" stroke="#FF758C" stroke-width="2"/>
+            <circle cx="344" cy="174" r="3" fill="#FF2A7A"/>
+          </g>
+
+          <!-- Three Candles -->
+          <g id="candlesGroup">
+            <rect x="252" y="114" width="9" height="28" rx="3" fill="#7DD3FC" stroke="#0284C7" stroke-width="1.8"/>
+            <line x1="256.5" y1="114" x2="256.5" y2="108" stroke="#3D1C38" stroke-width="2" stroke-linecap="round"/>
+            <path class="flame-item" d="M256.5 92 C250 100, 251 108, 256.5 109 C262 108, 263 100, 256.5 92 Z" fill="#FBBF24" stroke="#F97316" stroke-width="1.5"/>
+
+            <rect x="285.5" y="108" width="9" height="32" rx="3" fill="#FDE047" stroke="#CA8A04" stroke-width="1.8"/>
+            <line x1="290" y1="108" x2="290" y2="102" stroke="#3D1C38" stroke-width="2" stroke-linecap="round"/>
+            <path class="flame-item" d="M290 85 C283 94, 284 102, 290 103 C296 102, 297 94, 290 85 Z" fill="#FF758C" stroke="#FF2A7A" stroke-width="1.5"/>
+
+            <rect x="319" y="114" width="9" height="28" rx="3" fill="#F9A8D4" stroke="#DB2777" stroke-width="1.8"/>
+            <line x1="323.5" y1="114" x2="323.5" y2="108" stroke="#3D1C38" stroke-width="2" stroke-linecap="round"/>
+            <path class="flame-item" d="M323.5 92 C317 100, 318 108, 323.5 109 C329 108, 330 100, 323.5 92 Z" fill="#FBBF24" stroke="#F97316" stroke-width="1.5"/>
+          </g>
+
+          <!-- Smoke Wisps after Blowing Candles -->
+          <g id="smokeWisps">
+            <path d="M256 98 Q250 88 258 80" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M290 92 Q297 81 288 72" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M323 98 Q317 88 325 80" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Slice Sparkles -->
+          <g id="sliceSparkles">
+            <circle cx="345" cy="128" r="3.5" fill="#FBBF24"/>
+            <circle cx="372" cy="120" r="2.8" fill="#FF2A7A"/>
+            <circle cx="358" cy="112" r="2.5" fill="#38BDF8"/>
+          </g>
+
+          <!-- Wind Gust Lines when Blowing -->
+          <g id="windGustGroup">
+            <path d="M148 124 Q188 118 228 124" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+            <path d="M154 135 Q196 130 236 136" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M150 146 Q186 142 222 146" stroke="#A5F3FC" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Cute Bunny Buddy Character -->
+          <g id="bunnyCharacter">
+            <ellipse cx="105" cy="166" rx="28" ry="34" fill="#FFF0F6" stroke="#FF4D8D" stroke-width="3"/>
+            <ellipse cx="105" cy="169" rx="17" ry="22" fill="#FFE4F0"/>
+            <ellipse cx="90" cy="198" rx="12" ry="7" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="2.5"/>
+            <ellipse cx="120" cy="198" rx="12" ry="7" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="2.5"/>
+
+            <g id="earLeft">
+              <ellipse cx="86" cy="54" rx="9" ry="26" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+              <ellipse cx="86" cy="56" rx="4.5" ry="17" fill="#FF85B3"/>
+            </g>
+            <g id="earRight">
+              <ellipse cx="124" cy="54" rx="9" ry="26" fill="#FFC2D9" stroke="#FF4D8D" stroke-width="3"/>
+              <ellipse cx="124" cy="56" rx="4.5" ry="17" fill="#FF85B3"/>
+            </g>
+
+            <circle cx="105" cy="108" r="32" fill="#FFF0F6" stroke="#FF4D8D" stroke-width="3"/>
+            <circle cx="93" cy="104" r="4.2" fill="#3D1C38"/>
+            <circle cx="117" cy="104" r="4.2" fill="#3D1C38"/>
+            <circle cx="91.8" cy="102.6" r="1.4" fill="#FFFFFF"/>
+            <circle cx="115.8" cy="102.6" r="1.4" fill="#FFFFFF"/>
+
+            <ellipse cx="84" cy="113" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+            <ellipse cx="126" cy="113" rx="5.5" ry="3.4" fill="#FF9EC4"/>
+            <g id="blowCheeks">
+              <ellipse cx="84" cy="113" rx="7.2" ry="4.8" fill="#FF75A8"/>
+              <ellipse cx="126" cy="113" rx="7.2" ry="4.8" fill="#FF75A8"/>
+            </g>
+            <ellipse cx="105" cy="111" rx="3.5" ry="2.5" fill="#FF2A7A"/>
+            <path id="happySmile" d="M99 117 Q105 123 111 117" stroke="#3D1C38" stroke-width="2.6" stroke-linecap="round"/>
+            <circle id="blowMouthO" cx="105" cy="118" r="4.8" fill="#FF6B9D" stroke="#3D1C38" stroke-width="2.2"/>
+
+            <g id="buddyKnifeGroup">
+              <path d="M132 152 L176 124 L182 132 L138 158 Z" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+              <rect x="122" y="153" width="14" height="8" rx="4" transform="rotate(-30 122 153)" fill="#FF2A7A"/>
+            </g>
+          </g>
+        </svg>
+
+              <div class="cake-status-msg" id="cakeStatusMsg" aria-live="polite">🕯️ Step 1: Candles blow cheyyadaniki button nokku!</div>
+      <div>
+        <span class="cartoon-speech" id="cartoonSpeech" aria-live="polite">"Ammadhi birthday ki nenu candles blow chesi cake cut chesta!" 🐰🎂</span>
+
+        </div>
+      </div>
+
+      <div class="btn-area" id="cakeBtnArea">
+        <button class="btn-yes" id="blowBtn" type="button" onclick="blowCandles()">💨 Blow Out Candles!</button>
+        <button class="btn-yes" id="cutBtn" type="button" onclick="cutCake()" disabled>🔪 Cut Cake &amp; Serve Slice!</button>
+        <button class="btn-yes" id="toGateBtn" type="button" onclick="openMemoryGate()" style="display:none;">💖 Last Memory Question Ki Veldham!</button>
+      </div>
+    </div>
+
+    <!-- Stage 4: Final Memory Gate -->
+    <div class="gate-stage" id="gateStage">
+      <div class="cute-top-row">
+        <svg class="char-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Memory Lock">
+          <circle cx="60" cy="60" r="42" fill="#FFF0F6" stroke="#FF2A7A" stroke-width="3.5"/>
+          <path d="M60 80 C44 68, 36 52, 48 42 C54 37, 59 42, 60 46 C61 42, 66 37, 72 42 C84 52, 76 68, 60 80 Z" fill="#FF2A7A"/>
+        </svg>
+      </div>
+      <h2>Okka Chinna Sweet Memory Question 💖</h2>
+      <p style="font-size:0.95rem; font-weight:700; color:#6d3b66;">
+        Ee final answer chepthe mana grand birthday wish &amp; sweet memories unlock avuthayi ammadhi! ✨
+      </p>
+
+      <div class="gate-box">
+        <label class="gate-prompt" id="gatePrompt" for="gateAnswerInput">Mana last kalisina roju date ento cheppu ammadhi? 💕</label>
+        <input
+          type="text"
+          id="gateAnswerInput"
+          class="gate-input"
+          placeholder="DD/MM/YYYY or YYYY-MM-DD"
+          autocomplete="off"
+          onkeydown="if(event.key==='Enter') checkMemoryGate()"
+        />
+        <div class="gate-feedback" id="gateFeedback" aria-live="polite"></div>
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-yes" type="button" onclick="checkMemoryGate()">🔓 Unlock Birthday Wish &amp; Memories</button>
+      </div>
+    </div>
+
+    <!-- Stage 5: Grand Birthday Reveal -->
+    <div class="grand-reveal" id="grandReveal">
+      <div class="grand-banner">
+        <h2>🎉 Happy Birthday Naa Bangaram Ammadhi! 🎂💖</h2>
+        <div style="margin-top:8px; font-weight:700; font-size:1rem;">Eppatiki ilage navvuthu, hapi ga undali ra naa kutti! ✨</div>
+      </div>
+
+      <div class="last-meet-badge" id="lastMeetBadge">💕 Mana Sweet Memory Unlocked!</div>
+
+      <p>
+        Naa life lo nuvvu vachina taruvatha prathi roju oka chinna panduga la anipistundi ammadhi.
+        Nee navvu, nee muddu kopam, nee maatalu — anni naa gundelo eppatiki padilam ga untayi. 🌸
+      </p>
+      <p>
+        Ee kotta birthday year lo nuvvu anukunna prathi kalalu nijam avvali, eppudu kanta neeru rakunda
+        navvuthu hapi ga undalani manasara korukuntunnanu. Happy Birthday once again, naa bangaram ammadhi! 🥰🎂💖
+      </p>
+    </div>
+  </div>
+
+  <!-- Sweet Memories Section -->
+  <section class="memories-section" id="memoriesSection">
+    <h2>📸 Mana Sweet Memories</h2>
+    <p>Mana gunde lo dachukunna special moments ammadhi! 💕</p>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="empty-memories-note">
+        Add your special photo memory cards inside <strong>#galleryGrid</strong> whenever you want! 💖
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const YOUTUBE_HER_VIDEO_ID = 'p5p76d214s4';
+
+    const nicknames = [
+      'Naa Ammadhi 💖',
+      'Bujji Bangaram 🥰',
+      'Kutti Pondathi 🌸',
+      'Naa Ammadi 💕',
+      'Chinni Bangaram ✨',
+      'Muddu Ammadhi 😘'
+    ];
+
+    const questions = [
+      { q: 'Ammadhi... nenu ante neeku chala ishtama? 💖', tease: 'Cheppu ammadhi... naa gunde kottukuntundi! 😄' },
+      { q: 'Nenu konchem kopam ga unnapudu nuvvu nannu pattukuntava? 🥺', tease: 'Kopam vachina ninnu vadalanu kada ammadhi! 💕' },
+      { q: 'Mana kalisina aa roju gurtunda naa bangaram? 🌸', tease: 'Aa sweet roju eppatiki marchipolemu kada! 🥰' },
+      { q: 'Nuvvu silent ga unte naa manasu dull avuthundi telusa? 😔', tease: 'Konchem matladu ammadhi... naa world nuvve! 💖' },
+      { q: 'Nenu ninnu chala muddu chestanu, ishtame naa? 😘', tease: 'Siggu padaku ammadhi... cheppu! 😄' },
+      { q: 'Mana iddari madhya eppudu ilage prema untunda? 💕', tease: 'Eppatiki vidipom kada naa kutti! ✨' },
+      { q: 'Nuvvu navvuthunte naa tension antha pothundi telusa? 😊', tease: 'Nee navve naa strength ammadhi! 💖' },
+      { q: 'Nenu eppudu nee pakkane undalani anukuntunnava? 🤗', tease: 'Eppudu nee cheyyi pattukuni unta le! 💕' },
+      { q: 'Mana sweet memories anni neeku gurtunnaya? 📸', tease: 'Okkokka moment entha baguntundo kada! 🥰' },
+      { q: 'Nenu konchem over-care chesthe chiraku padava? 😅', tease: 'Nee meeda prema tho ne kada ammadhi! 💖' },
+      { q: 'Ee birthday roju nuvvu super hapi ga unnatte naa? 🎂', tease: 'Ee roju mottham nee de ammadhi! 🎉' },
+      { q: 'Nuvvu anukunna prathi kalalu nijam avvalani korukuntunnava? 🌟', tease: 'Anni manchi rojulu vasthayi le bangaram! ✨' },
+      { q: 'Nenu nee kosam chinna surprise chesanu, chudali ani unda? 🎁', tease: 'Mundhu inkonni questions clear cheyyi ammadhi! 😄' },
+      { q: 'Nuvvu naa life loki vachaka naa life change ayindi telusa? ✨', tease: 'Chala baga, hapi ga marindi ammadhi! 💖' },
+      { q: 'Mana madhya chinna godavalu vachina ventane sort avthaya? 🤝', tease: 'Prema unte godavalu kuda sweet ga untayi! 💕' },
+      { q: 'Nenu ninnu "Ammadhi" ani piliste baguntunda? 🥰', tease: 'Ade naa favorite word naa bangaram! 💖' },
+      { q: 'Nuvvu ekada unna naa gunde nee daggarane untundi telusa? 💓', tease: 'Distance unna prema okate ammadhi! ✨' },
+      { q: 'Mana future lo chala hapi moments untayani nammuthunnava? 🌈', tease: 'Chala baga undham kalisi ammadhi! 💕' },
+      { q: 'Nenu nee kosam eppudu nilabadthanu ani nammuthava? 🛡️', tease: 'Eppatiki nee support nene ammadhi! 💖' },
+      { q: 'Ee song ("her" — JVKE) vinappudu nenu gurtosthana? 🎶', tease: 'Ee song vibe super kada ammadhi! 🎧' },
+      { q: 'Nuvvu naa bestest person vi ani neeku telusa? 👑', tease: 'Naa prapancham lo nuvve first ammadhi! 💖' },
+      { q: 'Secret letter chadavalani unda naa bangaram? 💌', tease: 'Ippude open avuthundi chudu ammadhi! ✨' },
+      { q: 'Last question: Nenu ante neeku intha prema untunda? 💖', tease: 'Chalu inka... secret letter & cake ki vellipodham! 🎉' }
+    ];
+
+    // Optional exact date check; set this to the remembered date in YYYY-MM-DD format.
+    // Leave empty to accept any real calendar date entered in DD/MM/YYYY or YYYY-MM-DD format.
+    const EXPECTED_MEMORY_DATE = '';
+
+    let qIndex = 0;
+    let isTransitioning = false;
+    let isMusicPlaying = false;
+    let audioSourceMode = 'none'; // 'local' | 'youtube' | 'synth' | 'none'
+    let ytPlayer = null;
+    let ytApiReady = false;
+    let synthCtx = null;
+    let synthInterval = null;
+    let cakeBlown = false;
+    let cakeCut = false;
+    let cakeBusy = false;
+
+    const songAudio = document.getElementById('songAudio');
+    const mp3FileInput = document.getElementById('mp3FileInput');
+    songAudio.addEventListener('error', () => {
+      if (audioSourceMode === 'local') {
+        audioSourceMode = 'none';
+        updateMusicUI(false, '🎵 Play "her" — JVKE');
+        songHintBanner.style.display = 'block';
+      }
+    });
+    let selectedAudioObjectUrl = null;
+    const musicBtn = document.getElementById('musicBtn');
+    const musicBtnLabel = document.getElementById('musicBtnLabel');
+    const songHintBanner = document.getElementById('songHintBanner');
+
+    function updateMusicUI(playing, labelText) {
+      isMusicPlaying = playing;
+      if (playing) {
+        musicBtn.classList.add('playing');
+        musicBtnLabel.textContent = labelText || '⏸ Pause "her" — JVKE';
+      } else {
+        musicBtn.classList.remove('playing');
+        musicBtnLabel.textContent = labelText || '🎵 Play "her" — JVKE';
+      }
+    }
+
+    // Allow picking local MP3 file directly on mobile/desktop if file isn't adjacent
+    mp3FileInput.addEventListener('change', function (e) {
+      const file = e.target.files && e.target.files[0];
+      e.target.value = ''; // Allow selecting the same file again.
+      if (!file) return;
+
+      stopSynthMusic();
+      if (ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+        try { ytPlayer.pauseVideo(); } catch (_) {}
+      }
+
+      const objectUrl = URL.createObjectURL(file);
+      songAudio.pause();
+      songAudio.src = objectUrl;
+      if (selectedAudioObjectUrl) URL.revokeObjectURL(selectedAudioObjectUrl);
+      selectedAudioObjectUrl = objectUrl;
+      songAudio.volume = 0.92;
+      songAudio.play().then(() => {
+        audioSourceMode = 'local';
+        songHintBanner.style.display = 'none';
+        updateMusicUI(true, `⏸ Pause ${file.name}`);
+        showNicknamePop('Song Loaded & Playing! 🎶💖');
+      }).catch(() => {
+        audioSourceMode = 'none';
+        updateMusicUI(false, `🎵 Play ${file.name}`);
+        showNicknamePop('Could not play this audio file. Try another MP3. 🎵');
+      });
+    });
+
+    // Soft Web Audio music-box fallback, including offline and file:// use.
+    async function startSynthMusic() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return false;
+        if (!synthCtx) synthCtx = new AudioCtx();
+        if (synthCtx.state === 'suspended') await synthCtx.resume();
+        if (synthCtx.state !== 'running') return false;
+        stopSynthMusic(false);
+
+        // Gentle romantic piano/music-box progression inspired by soft ballad tempo
+        const notes = [
+          523.25, 659.25, 783.99, 659.25,
+          493.88, 659.25, 783.99, 659.25,
+          440.00, 523.25, 659.25, 523.25,
+          349.23, 440.00, 523.25, 659.25
+        ];
+        let step = 0;
+
+        const playStep = () => {
+          if (!synthCtx || synthCtx.state !== 'running') return;
+          const now = synthCtx.currentTime;
+          const osc = synthCtx.createOscillator();
+          const gain = synthCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(notes[step % notes.length], now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.075, now + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.72);
+
+          osc.connect(gain);
+          gain.connect(synthCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.75);
+          step++;
+        };
+
+        playStep();
+        synthInterval = setInterval(playStep, 460);
+        audioSourceMode = 'synth';
+        updateMusicUI(true, '⏸ Pause Melody 🎶');
+        songHintBanner.style.display = 'block';
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function stopSynthMusic(resetMode = true) {
+      if (synthInterval) {
+        clearInterval(synthInterval);
+        synthInterval = null;
+      }
+      if (resetMode && audioSourceMode === 'synth') {
+        audioSourceMode = 'none';
+      }
+    }
+
+    function initYouTubeFallback() {
+      if (window.location.protocol === 'file:') return; // YouTube embed blocks file:// origins
+      if (window.YT && window.YT.Player) {
+        ytApiReady = true;
+        createYouTubePlayer();
+        return;
+      }
+      if (!document.getElementById('ytIframeApiScript')) {
+        const tag = document.createElement('script');
+        tag.id = 'ytIframeApiScript';
+        tag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(tag);
+      }
+    }
+
+    window.onYouTubeIframeAPIReady = function () {
+      ytApiReady = true;
+      createYouTubePlayer();
+    };
+
+    function createYouTubePlayer() {
+      if (ytPlayer || !ytApiReady) return;
+      ytPlayer = new window.YT.Player('ytAudioMount', {
+        height: '120',
+        width: '120',
+        videoId: YOUTUBE_HER_VIDEO_ID,
+        playerVars: {
+          autoplay: 0,
+          controls: 0,
+          loop: 1,
+          playlist: YOUTUBE_HER_VIDEO_ID,
+          rel: 0,
+          modestbranding: 1,
+          playsinline: 1
+        },
+        events: {
+          onReady: function (event) {
+            event.target.setVolume(85);
+            if (audioSourceMode === 'youtube_pending') {
+              stopSynthMusic(false);
+              audioSourceMode = 'youtube';
+              event.target.playVideo();
+              updateMusicUI(true, '⏸ Pause "her" — JVKE');
+              songHintBanner.style.display = 'none';
+            }
+          },
+          onStateChange: function (event) {
+            if (audioSourceMode === 'youtube') {
+              if (event.data === window.YT.PlayerState.PLAYING) {
+                updateMusicUI(true, '⏸ Pause "her" — JVKE');
+              } else if (event.data === window.YT.PlayerState.PAUSED || event.data === window.YT.PlayerState.ENDED) {
+                updateMusicUI(false, '🎵 Play "her" — JVKE');
+              }
+            }
+          }
+        }
+      });
+    }
+
+    async function startMusic() {
+      // 1. Try local MP3 first
+      try {
+        if (!songAudio.getAttribute('src') && songAudio.querySelector('source')) {
+          songAudio.src = songAudio.querySelector('source').getAttribute('src');
+        }
+        songAudio.volume = 0.9;
+        await songAudio.play();
+        stopSynthMusic(false);
+        audioSourceMode = 'local';
+        songHintBanner.style.display = 'none';
+        updateMusicUI(true, '⏸ Pause "her" — JVKE');
+        return true;
+      } catch (_) {
+        // 2. Try YouTube if hosted over http/https
+        if (window.location.protocol !== 'file:') {
+          initYouTubeFallback();
+          if (ytPlayer && typeof ytPlayer.playVideo === 'function') {
+            try {
+              stopSynthMusic(false);
+              ytPlayer.setVolume(85);
+              ytPlayer.playVideo();
+              audioSourceMode = 'youtube';
+              songHintBanner.style.display = 'none';
+              updateMusicUI(true, '⏸ Pause "her" — JVKE');
+              return true;
+            } catch (_) {}
+          } else {
+            audioSourceMode = 'youtube_pending';
+          }
+        }
+
+        // 3. Fall back to a built-in melody when audio is supported.
+        const synthStarted = await startSynthMusic();
+        if (!synthStarted) {
+          audioSourceMode = 'none';
+          songHintBanner.style.display = 'block';
+          updateMusicUI(false, '🎵 Audio unavailable');
+          showNicknamePop('Audio could not start. Try loading an MP3. 🎵');
+        }
+        return synthStarted;
+      }
+    }
+
+    function pauseMusic() {
+      if (audioSourceMode === 'youtube' && ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+        try { ytPlayer.pauseVideo(); } catch (_) {}
+      }
+      stopSynthMusic(false);
+      songAudio.pause();
+      audioSourceMode = 'none';
+      updateMusicUI(false, '🎵 Play "her" — JVKE');
+    }
+
+    async function toggleMusic() {
+      if (isMusicPlaying) {
+        pauseMusic();
+      } else {
+        await startMusic();
+      }
+    }
+
+    function startSurprise() {
+      startMusic();
+      document.getElementById('startStage').style.display = 'none';
+      document.getElementById('questionStage').style.display = 'block';
+      qIndex = 0;
+      renderQuestion(false);
+      spawnConfetti(28);
+      showNicknamePop('Start Ayindi Ammadhi! 💖');
+    }
+
+    function renderQuestion(withEnterAnim = true) {
+      const qObj = questions[qIndex];
+      const qBox = document.getElementById('questionBox');
+      const qText = document.getElementById('questionText');
+      const teaseText = document.getElementById('teaseText');
+      const progressPill = document.getElementById('progressPill');
+
+      progressPill.textContent = `Question ${qIndex + 1} / ${questions.length} 💖`;
+      qText.textContent = qObj.q;
+      teaseText.textContent = qObj.tease;
+
+      qBox.classList.remove('hiding', 'entering');
+      if (withEnterAnim) {
+        void qBox.offsetWidth;
+        qBox.classList.add('entering');
+      }
+
+      resetNoButton();
+    }
+
+    function handleQuestionYes() {
+      if (isTransitioning) return;
+      isTransitioning = true;
+
+      if (!isMusicPlaying) {
+        startMusic();
+      }
+
+      const qBox = document.getElementById('questionBox');
+      qBox.classList.remove('entering');
+      qBox.classList.add('hiding');
+
+      spawnConfetti(16);
+      showNicknamePop(nicknames[qIndex % nicknames.length]);
+
+      setTimeout(() => {
+        qIndex++;
+        if (qIndex < questions.length) {
+          renderQuestion(true);
+          isTransitioning = false;
+        } else {
+          document.getElementById('questionStage').style.display = 'none';
+          document.getElementById('letterStage').style.display = 'block';
+          resetNoButton();
+          spawnConfetti(42);
+          showNicknamePop('Secret Letter Unlocked! 💌');
+          isTransitioning = false;
+        }
+      }, 280);
+    }
+
+    const noBtn = document.getElementById('noBtn');
+    const teaseEl = document.getElementById('teaseText');
+    let noMoved = false;
+
+    const noJokes = [
+      'Ayyo! "No" button jump chesindi ga! 😄',
+      'Ammadhi "No" nokkalani chustunnava? Pandii laa! 😉',
+      'Naa daggariki vachey ammadhi... "No" escape ayindi! 😜',
+      'Eppudu "Avunu" cheppali kada naa bangaram! 💖',
+      'Endhuku athamanu "No"button tap chasthunavu  na medha kopam ha! 😜 ',
+      'No button ki kuda siggu vachindi anukunta! 😂'
+
+    ];
+    let noJokeIdx = 0;
+
+    function resetNoButton() {
+      noMoved = false;
+      noBtn.style.position = '';
+      noBtn.style.left = '';
+      noBtn.style.top = '';
+      noBtn.style.transform = '';
+    }
+
+    function moveNoButtonAway(pointerX, pointerY) {
+      if (document.getElementById('questionStage').style.display !== 'block') return;
+      if (!noMoved) {
+        noMoved = true;
+        noBtn.style.position = 'fixed';
+      }
+
+      const margin = 16;
+      const bw = noBtn.offsetWidth || 86;
+      const bh = noBtn.offsetHeight || 42;
+      const vw = document.documentElement.clientWidth || window.innerWidth;
+      const vh = document.documentElement.clientHeight || window.innerHeight;
+      const maxX = Math.max(margin, vw - bw - margin);
+      const maxY = Math.max(margin, vh - bh - margin);
+
+      let bestX = margin;
+      let bestY = margin;
+      let bestDist = -1;
+
+      for (let i = 0; i < 16; i++) {
+        const candX = margin + Math.random() * (maxX - margin);
+        const candY = margin + Math.random() * (maxY - margin);
+        const cx = candX + bw / 2;
+        const cy = candY + bh / 2;
+        const dist = Math.hypot(cx - pointerX, cy - pointerY);
+        if (dist > bestDist) {
+          bestDist = dist;
+          bestX = candX;
+          bestY = candY;
+        }
+      }
+
+      noBtn.style.left = `${Math.round(bestX)}px`;
+      noBtn.style.top = `${Math.round(bestY)}px`;
+      noBtn.style.transform = `rotate(${Math.round((Math.random() - 0.5) * 18)}deg) scale(0.95)`;
+
+      teaseEl.textContent = noJokes[noJokeIdx % noJokes.length];
+      noJokeIdx++;
+    }
+
+    noBtn.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse') {
+        moveNoButtonAway(e.clientX, e.clientY);
+      }
+    });
+
+    noBtn.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      moveNoButtonAway(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2);
+    });
+
+    noBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      moveNoButtonAway(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2);
+    });
+
+    window.addEventListener('resize', () => {
+      if (noMoved) resetNoButton();
+    });
+
+    document.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      if (document.getElementById('questionStage').style.display !== 'block') return;
+      const rect = noBtn.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dist = Math.hypot(e.clientX - cx, e.clientY - cy);
+      if (dist < 76) {
+        moveNoButtonAway(e.clientX, e.clientY);
+      }
+    });
+
+    function openCakeStage() {
+      document.getElementById('letterStage').style.display = 'none';
+      document.getElementById('cakeStage').style.display = 'block';
+      spawnConfetti(30);
+    }
+
+    function setSceneClass(cls, add) {
+      const scene = document.getElementById('celebrationScene');
+      const arena = document.getElementById('cartoonArena');
+      if (add) {
+        scene.classList.add(cls);
+        arena.classList.add(cls);
+      } else {
+        scene.classList.remove(cls);
+        arena.classList.remove(cls);
+      }
+    }
+
+    function blowCandles() {
+      if (cakeBlown || cakeBusy) return;
+      cakeBusy = true;
+
+      const statusMsg = document.getElementById('cakeStatusMsg');
+      const speech = document.getElementById('cartoonSpeech');
+      const blowBtn = document.getElementById('blowBtn');
+      const cutBtn = document.getElementById('cutBtn');
+
+      blowBtn.disabled = true;
+      statusMsg.textContent = '💨 Buddy gattiga blow chestunnadu... wish chesko ammadhi!';
+      speech.textContent = '"Huffff... puffff! Wish chesko ammadhi!" 💨🕯️';
+
+      setSceneClass('scene-blowing', true);
+
+      setTimeout(() => {
+        setSceneClass('scene-blowing', false);
+        setSceneClass('scene-blown', true);
+        cakeBlown = true;
+        cakeBusy = false;
+        cutBtn.disabled = false;
+        statusMsg.textContent = '✨ Candles aaripoyayi! Ippudu "Cut Cake & Serve Slice!" nokku!';
+        speech.textContent = '"Super! Candles blow ayipoyayi! Cake cut cheddama?" 🎉';
+        spawnConfetti(34);
+        showNicknamePop('Wish Cheppesava Ammadhi? ✨');
+      }, 1050);
+    }
+
+    function cutCake() {
+      if (!cakeBlown || cakeCut || cakeBusy) return;
+      cakeBusy = true;
+
+      const statusMsg = document.getElementById('cakeStatusMsg');
+      const speech = document.getElementById('cartoonSpeech');
+      const cutBtn = document.getElementById('cutBtn');
+      const toGateBtn = document.getElementById('toGateBtn');
+
+      cutBtn.disabled = true;
+      statusMsg.textContent = '🔪 Buddy cake cut chesi slice plate lo peduthunnadu...';
+      speech.textContent = '"Slice... slice... idi naa Ammadhi kosam sweet slice!" 🍰💖';
+
+      setSceneClass('scene-cutting', true);
+
+      setTimeout(() => {
+        cakeCut = true;
+        cakeBusy = false;
+        statusMsg.textContent = '🎂 Cake cut ayindi & slice ready! Next memory question ki veldham!';
+        speech.textContent = '"Happy Birthday Naa Ammadhi! Slice teesuko!" 🥰🍰';
+        toGateBtn.style.display = 'inline-block';
+        spawnConfetti(55);
+        showNicknamePop('Cake Cut Ayindi! 🎂💖');
+      }, 1350);
+    }
+
+    function handleSceneClick() {
+      if (!cakeBlown) {
+        blowCandles();
+      } else if (!cakeCut) {
+        cutCake();
+      } else {
+        spawnConfetti(22);
+      }
+    }
+
+    function openMemoryGate() {
+      document.getElementById('cakeStage').style.display = 'none';
+      document.getElementById('gateStage').style.display = 'block';
+      setTimeout(() => {
+        const inp = document.getElementById('gateAnswerInput');
+        if (inp) inp.focus();
+      }, 120);
+    }
+
+    function normalizeMemoryDate(value) {
+      const input = value.trim();
+      let year;
+      let month;
+      let day;
+      let match = input.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+
+      if (match) {
+        [, year, month, day] = match;
+      } else {
+        match = input.match(/^(\d{1,2})[/.\-](\d{1,2})[/.\-](\d{4})$/);
+        if (!match) return null;
+        [, day, month, year] = match;
+      }
+
+      year = Number(year);
+      month = Number(month);
+      day = Number(day);
+      const date = new Date(year, month - 1, day);
+      if (year < 1 || date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+        return null;
+      }
+      return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    }
+
+    function checkMemoryGate() {
+      const input = document.getElementById('gateAnswerInput');
+      const feedback = document.getElementById('gateFeedback');
+      const raw = (input.value || '').trim();
+
+      if (!raw) {
+        feedback.textContent = 'Konchem mana kalisina roju date type cheyyi ammadhi! 💕';
+        input.focus();
+        return;
+      }
+
+      const submittedDate = normalizeMemoryDate(raw);
+      if (!submittedDate) {
+        feedback.textContent = 'Valid date enter cheyyi (DD/MM/YYYY or YYYY-MM-DD), ammadhi! 💕';
+        input.focus();
+        return;
+      }
+
+      const expectedDate = EXPECTED_MEMORY_DATE ? normalizeMemoryDate(EXPECTED_MEMORY_DATE) : null;
+      if (EXPECTED_MEMORY_DATE && (!expectedDate || submittedDate !== expectedDate)) {
+        feedback.textContent = 'Date sariga ledu ammadhi—marosari try cheyyi! 💕';
+        input.focus();
+        return;
+      }
+
+      document.getElementById('lastMeetBadge').textContent = `💕 Mana Sweet Memory: ${raw}`;
+      feedback.textContent = '';
+      document.getElementById('gateStage').style.display = 'none';
+      document.getElementById('grandReveal').style.display = 'block';
+
+      spawnConfetti(85);
+      showNicknamePop('Happy Birthday Naa Ammadhi! 🎂💖');
+      document.getElementById('mainCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function spawnConfetti(count = 36) {
+      const colors = ['#ff2a7a', '#ff758c', '#fbbf24', '#38bdf8', '#a855f7', '#34d399'];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.backgroundColor = colors[i % colors.length];
+        piece.style.left = `${Math.random() * 96}vw`;
+        piece.style.top = `${-10 - Math.random() * 20}px`;
+        piece.style.setProperty('--dx', `${(Math.random() - 0.5) * 220}px`);
+        piece.style.setProperty('--dy', `${260 + Math.random() * 460}px`);
+        piece.style.animationDuration = `${1.7 + Math.random() * 1.2}s`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 3000);
+      }
+    }
+
+    function showNicknamePop(text) {
+      const el = document.createElement('div');
+      el.className = 'nickname-pop';
+      el.textContent = text;
+      el.style.left = `${12 + Math.random() * 52}vw`;
+      el.style.top = `${24 + Math.random() * 34}vh`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 2050);
+    }
+
+    const bgHearts = document.getElementById('bgHearts');
+    const heartColors = ['#ff4d8d', '#ff85b3', '#ff2a7a', '#f472b6', '#fb7185'];
+    setInterval(() => {
+      if (document.hidden) return;
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.classList.add('floating-svg');
+      svg.style.left = `${Math.random() * 94}vw`;
+      const dur = 6 + Math.random() * 5;
+      svg.style.animationDuration = `${dur}s`;
+      const size = 18 + Math.random() * 16;
+      svg.style.width = `${size}px`;
+      svg.style.height = `${size}px`;
+
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+      path.setAttribute('fill', heartColors[Math.floor(Math.random() * heartColors.length)]);
+      svg.appendChild(path);
+      bgHearts.appendChild(svg);
+
+      setTimeout(() => svg.remove(), dur * 1000 + 200);
+    }, 600);
+  </script>
+</body>
+</html>
